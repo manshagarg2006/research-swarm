@@ -1,16 +1,39 @@
-﻿.env
+﻿# Environment and secrets
+.env
 .env.*
 !.env.example
-venv/
 .venv/
+venv/
+env/
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Caches and tests
 .pytest_cache/
-.mypy_cache/
 .ruff_cache/
+.mypy_cache/
 .coverage
 htmlcov/
-dist/
-build/
-*.egg-info/
+
+# Runtime data
+/data/
+runs/*
+!runs/.gitkeep
+benchmarks/results/*.tmp
+*.log
+
+# Model weights
+*.gguf
+*.safetensors
+*.bin
+
+# OS and editors
 .DS_Store
+.idea/
+.vscode/
+.claude/

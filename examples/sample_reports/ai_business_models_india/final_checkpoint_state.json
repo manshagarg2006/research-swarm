@@ -1,0 +1,70 @@
+{
+  "run_id": "20261216-170454-identify-emerging-ai-business-mo-b024",
+  "topic": "Identify emerging AI business models globally, determine which are commercially sustainable, investigate their economics and competitive advantages, and identify which can be replicated in India.",
+  "mode": "deep",
+  "checkpoint_seq": 64,
+  "resumed_count": 1,
+  "status": "completed",
+  "budget": {
+    "max_queries": 120,
+    "queries_used": 83,
+    "max_documents": 25,
+    "documents_used": 25,
+    "max_minutes": 30.0,
+    "elapsed_minutes": 4.42,
+    "per_agent": {
+      "academic_scout": 7,
+      "duckduckgo_scout": 1,
+      "empirical": 6,
+      "global_web": 3,
+      "government": 12,
+      "meta_analysis": 4,
+      "news": 4,
+      "scientific_scout": 11,
+      "citation_network": 8,
+      "contradiction_hunter": 3,
+      "negative_evidence": 4,
+      "replication": 2,
+      "devils_advocate": 1,
+      "citation_verifier": 13,
+      "specialist_adaptation_pathways": 4
+    }
+  },
+  "current_wave": "synthesis",
+  "round": 0,
+  "last_successful_operation": "wave synthesis#0 complete",
+  "completed_tasks": [
+    "20261216-170454-identify-emerging-ai-business-mo-b024:synthesis:0:chief_orchestrator",
+    "20261216-170454-identify-emerging-ai-business-mo-b024:synthesis:0:quality_controller",
+    "20261216-170454-identify-emerging-ai-business-mo-b024:synthesis:0:knowledge_graph",
+    "20261216-170454-identify-emerging-ai-business-mo-b024:synthesis:0:synthesis",
+    "20261216-170454-identify-emerging-ai-business-mo-b024:synthesis:0:report_generator",
+    "20261216-170454-identify-emerging-ai-business-mo-b024:synthesis:0:research_auditor"
+  ],
+  "pending_tasks": [],
+  "failed_tasks": [],
+  "counts": {
+    "sources": 396,
+    "documents": 17,
+    "claims": 714,
+    "claims_verified": 198,
+    "contradictions": 0,
+    "entities": 1617,
+    "searches": 70,
+    "gaps": 4
+  },
+  "saved_at": "2026-12-16T17:09:29+00:00",
+  "wave_history": [
+    "planning#0",
+    "discovery#0",
+    "collection#0",
+    "extraction#0",
+    "analysis#0",
+    "counter_research#0",
+    "debate#0",
+    "verification#0",
+    "gap_analysis#0",
+    "follow_up#1",
+    "synthesis#0"
+  ]
+}
