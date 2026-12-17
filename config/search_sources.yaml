@@ -1,0 +1,116 @@
+# Search source registry. Records how each provider is accessed, its limits and
+# terms. `rate_per_minute` is enforced client-side. A provider whose access
+# method needs something you have not configured reports status
+# "unconfigured" and is never counted as searched.
+#
+# No provider here needs a paid key. Keys marked optional are free-tier keys
+# some providers issue; the system works without any of them.
+providers:
+  duckduckgo:
+    kind: web
+    access: "Public HTML endpoint html.duckduckgo.com/html (no key)"
+    rate_per_minute: 8
+    terms: "Personal, low-volume use. Bot challenges are reported, never bypassed."
+    enabled: true
+  searxng:
+    kind: web
+    access: "Self-hosted SearXNG JSON API (set search.searxng_url)"
+    rate_per_minute: 30
+    terms: "Your own instance; upstream engines' terms apply."
+    enabled: true
+  google:
+    kind: web
+    access: "Via your SearXNG instance (engines=google), or Google Programmable Search JSON API with your own free-tier key (env GOOGLE_CSE_KEY + GOOGLE_CSE_CX)"
+    rate_per_minute: 10
+    terms: "No scraping of google.com result pages. Free tier: 100 queries/day."
+    enabled: true
+  bing:
+    kind: web
+    access: "Via your SearXNG instance (engines=bing). The Bing Web Search API was retired by Microsoft in 2025."
+    rate_per_minute: 10
+    terms: "No scraping of bing.com result pages."
+    enabled: true
+  brave:
+    kind: web
+    access: "Via your SearXNG instance (engines=brave), or Brave Search API with your own free-plan key (env BRAVE_API_KEY)"
+    rate_per_minute: 10
+    terms: "Free plan is rate limited (1 query/second)."
+    enabled: true
+  wikipedia:
+    kind: reference
+    access: "MediaWiki Action API, en.wikipedia.org/w/api.php (no key)"
+    rate_per_minute: 60
+    terms: "CC BY-SA content; identify client in User-Agent."
+    enabled: true
+  wikidata:
+    kind: reference
+    access: "Wikidata wbsearchentities API (no key)"
+    rate_per_minute: 60
+    terms: "CC0 data."
+    enabled: true
+  openalex:
+    kind: academic
+    access: "api.openalex.org/works (no key; optional free key env OPENALEX_API_KEY)"
+    rate_per_minute: 60
+    terms: "CC0 metadata. Daily request budget applies."
+    enabled: true
+  crossref:
+    kind: academic
+    access: "api.crossref.org/works (no key)"
+    rate_per_minute: 40
+    terms: "Metadata free to reuse; polite pool with contact email."
+    enabled: true
+  arxiv:
+    kind: academic
+    access: "export.arxiv.org/api/query Atom feed (no key)"
+    rate_per_minute: 15
+    terms: "One request every 3 seconds."
+    enabled: true
+  semantic_scholar:
+    kind: academic
+    access: "api.semanticscholar.org/graph/v1 (no key; shared unauthenticated pool, frequently rate limited)"
+    rate_per_minute: 10
+    terms: "Semantic Scholar API licence; 429s are expected without a key."
+    enabled: true
+  pubmed:
+    kind: academic
+    access: "NCBI E-utilities esearch + esummary (no key)"
+    rate_per_minute: 20
+    terms: "Max 3 requests/second without key."
+    enabled: true
+  europe_pmc:
+    kind: academic
+    access: "ebi.ac.uk/europepmc/webservices/rest/search (no key)"
+    rate_per_minute: 40
+    terms: "Free; open-access subset reusable per article licence."
+    enabled: true
+  doaj:
+    kind: academic
+    access: "doaj.org/api/search/articles (no key)"
+    rate_per_minute: 20
+    terms: "CC0 metadata."
+    enabled: true
+  gdelt:
+    kind: news
+    access: "GDELT DOC 2.0 API api.gdeltproject.org/api/v2/doc/doc (no key)"
+    rate_per_minute: 10
+    terms: "Free; one request every 5 seconds recommended."
+    enabled: true
+  federal_register:
+    kind: government
+    access: "federalregister.gov/api/v1/documents.json (no key)"
+    rate_per_minute: 30
+    terms: "US public domain."
+    enabled: true
+  world_bank:
+    kind: government
+    access: "World Bank Documents & Reports API search.worldbank.org/api/v2/wds (no key)"
+    rate_per_minute: 30
+    terms: "World Bank terms of use (mostly CC BY 4.0)."
+    enabled: true
+  sec_edgar:
+    kind: government
+    access: "efts.sec.gov/LATEST/search-index full-text search (no key, User-Agent with contact required)"
+    rate_per_minute: 30
+    terms: "Max 10 requests/second; SEC asks for a contact address in User-Agent (app.contact_email)."
+    enabled: true

@@ -1,0 +1,111 @@
+# Research modes change agent allocation, budgets, query emphasis and outputs.
+# `agents: all` enables every agent; otherwise list ids. `disable` removes ids.
+# `angle_templates` seeds angles when no local model is available.
+# `query_focus` adds mode-specific terms to the Query Intelligence Agent.
+defaults: &defaults
+  max_waves: 11
+  max_follow_up_rounds: 1
+  max_queries: 120
+  max_queries_per_agent: 4
+  max_documents: 25
+  max_minutes: 30
+  min_angle_coverage: 3          # sources with claims per angle considered "covered"
+  diminishing_returns_ratio: 0.15 # stop follow-up if new-source yield falls below this
+  reports: [executive, dossier, disagreements, datasets]
+  formats: [md, html, json, csv]
+
+modes:
+  quick:
+    <<: *defaults
+    description: Focused investigation, few agents, concise report.
+    agents: [chief_orchestrator, research_strategy, query_intelligence, duckduckgo_scout, global_web,
+             academic_scout, document_harvester, claim_extractor, entity_intelligence, quantitative,
+             source_reliability, negative_evidence, disagreement, evidence_verifier, gap_detector,
+             quality_controller, synthesis, report_generator, research_auditor, knowledge_graph]
+    max_follow_up_rounds: 0
+    max_queries: 30
+    max_queries_per_agent: 2
+    max_documents: 8
+    max_minutes: 10
+    angle_templates: [overview, evidence, risks]
+
+  deep:
+    <<: *defaults
+    description: Multi-angle investigation with academic research and verification.
+    agents: all
+    disable: [google_scout, bing_scout, brave_scout]
+    max_queries: 120
+    max_documents: 25
+    angle_templates: [overview, economics, technology, evidence, risks, regulation]
+    reports: [executive, literature, dossier, disagreements, datasets]
+
+  comprehensive:
+    <<: *defaults
+    description: Every agent, broad discovery, extensive follow-up.
+    agents: all
+    max_follow_up_rounds: 2
+    max_queries: 260
+    max_queries_per_agent: 6
+    max_documents: 60
+    max_minutes: 90
+    angle_templates: [overview, history, economics, technology, evidence, risks, regulation, competition, geography, future]
+    reports: [executive, literature, dossier, disagreements, datasets]
+    formats: [md, html, json, csv, xlsx, docx, pdf]
+
+  academic:
+    <<: *defaults
+    description: Scholarly literature, methodology and research gaps first.
+    agents: [chief_orchestrator, research_strategy, gap_detector, query_intelligence, quality_controller,
+             academic_scout, scientific_scout, empirical, citation_network, methodology, meta_analysis,
+             replication, critical_review, negative_evidence, document_harvester, claim_extractor,
+             entity_intelligence, quantitative, source_reliability, citation_verifier, evidence_verifier,
+             disagreement, peer_review, knowledge_graph, synthesis, report_generator, research_auditor]
+    max_queries_per_agent: 5
+    angle_templates: [foundations, methods, empirical findings, conflicting findings, limitations, future directions]
+    query_focus: [systematic review, empirical study, meta-analysis]
+    reports: [literature, executive, dossier, disagreements, datasets]
+
+  competitive:
+    <<: *defaults
+    description: Markets, companies, competitors, products and trends.
+    agents: all
+    disable: [scientific_scout, replication, meta_analysis]
+    angle_templates: [market size, key players, business models, pricing, differentiation, threats]
+    query_focus: [market share, competitors, revenue, pricing]
+
+  due_diligence:
+    <<: *defaults
+    description: Companies, founders, financial evidence, risks and positioning.
+    agents: all
+    disable: [scientific_scout, meta_analysis]
+    angle_templates: [company background, financials, leadership, market, legal and regulatory, risks]
+    query_focus: [annual report, filing, lawsuit, funding, revenue]
+
+  technology:
+    <<: *defaults
+    description: Technical papers, implementation, maturity and limitations.
+    agents: all
+    disable: [government]
+    angle_templates: [state of the art, implementations, benchmarks, maturity, limitations, adoption]
+    query_focus: [benchmark, architecture, limitations, deployment]
+
+  regulatory:
+    <<: *defaults
+    description: Laws, official guidance and jurisdictional differences.
+    agents: all
+    disable: [scientific_scout, citation_network, meta_analysis, replication]
+    angle_templates: [current law, proposed rules, enforcement, jurisdictions, compliance burden, criticism]
+    query_focus: [regulation, act, guidance, enforcement]
+
+  investigative:
+    <<: *defaults
+    description: People, organisations, events and relationships from lawful public information.
+    agents: all
+    disable: [scientific_scout, meta_analysis, replication, empirical]
+    angle_templates: [background, timeline, relationships, official records, allegations and responses]
+    query_focus: [official record, court, filing, statement]
+
+  custom:
+    <<: *defaults
+    description: Fully user-configured workflow (pass --agents, --angles and limits).
+    agents: all

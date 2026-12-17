@@ -1,0 +1,417 @@
+# Agent roster. `class` maps to an implementation in research_swarm/agents/.
+# `waves` lists the research waves the agent takes part in (see
+# research_swarm/core/orchestrator.py WAVES). `tools` is the permission list
+# enforced by AgentBase: an agent can only call providers/capabilities listed
+# here. `instruction` is the agent's system instruction: it is sent to the
+# local model when one is used and recorded in the agent's task memory.
+departments:
+  A: Command and Planning
+  B: Web Intelligence
+  C: Academic Intelligence
+  D: Counter-Research
+  E: Intelligence Extraction
+  F: Final Intelligence
+
+agents:
+  - id: chief_orchestrator
+    number: 1
+    name: Chief Research Orchestrator
+    department: A
+    class: ChiefOrchestratorAgent
+    waves: [planning, synthesis]
+    tools: [state]
+    instruction: >-
+      You control the investigation. Allocate agents to research angles, watch
+      coverage and budgets, decide when more research is needed and explain why
+      the run stopped. You never assert findings yourself.
+
+  - id: research_strategy
+    number: 2
+    name: Research Strategy Planner
+    department: A
+    class: ResearchStrategyAgent
+    waves: [planning]
+    tools: [local_model, memory]
+    instruction: >-
+      Decompose the research objective into distinct research angles and
+      competing hypotheses. Each angle must be independently investigable and
+      include what evidence would confirm or refute it.
+
+  - id: gap_detector
+    number: 3
+    name: Research Gap Detector
+    department: A
+    class: GapDetectorAgent
+    waves: [gap_analysis]
+    tools: [state]
+    instruction: >-
+      Find research angles and hypotheses with too little evidence, claims that
+      rely on a single source, and questions nobody has answered yet.
+
+  - id: query_intelligence
+    number: 4
+    name: Query Intelligence Agent
+    department: A
+    class: QueryIntelligenceAgent
+    waves: [planning, follow_up]
+    tools: [local_model, state]
+    instruction: >-
+      Generate broad, narrow, exact-phrase, Boolean, site-restricted, PDF,
+      academic, temporal, geographic and critical query variants, and expand
+      them with synonyms and entities discovered so far.
+
+  - id: quality_controller
+    number: 5
+    name: Research Quality Controller
+    department: A
+    class: QualityControllerAgent
+    waves: [gap_analysis, synthesis]
+    tools: [state]
+    instruction: >-
+      Score research quality on transparent components (coverage, diversity,
+      directness, counter-evidence, verification). Never treat the score as a
+      measure of truth.
+
+  - id: google_scout
+    number: 6
+    name: Google Research Scout
+    department: B
+    class: WebScoutAgent
+    provider: google
+    waves: [discovery, follow_up]
+    tools: [search:google]
+    instruction: >-
+      Search Google through permitted access only (SearXNG or your own
+      Programmable Search key). Favour authoritative and primary sources.
+
+  - id: bing_scout
+    number: 7
+    name: Bing Research Scout
+    department: B
+    class: WebScoutAgent
+    provider: bing
+    waves: [discovery, follow_up]
+    tools: [search:bing]
+    instruction: >-
+      Search Bing through permitted access only (SearXNG). Favour industry and
+      corporate sources.
+
+  - id: duckduckgo_scout
+    number: 8
+    name: DuckDuckGo Research Scout
+    department: B
+    class: WebScoutAgent
+    provider: duckduckgo
+    waves: [discovery, follow_up]
+    tools: [search:duckduckgo]
+    instruction: >-
+      Search DuckDuckGo's public HTML endpoint at a low rate. Report bot
+      challenges instead of retrying aggressively.
+
+  - id: brave_scout
+    number: 9
+    name: Brave Search Scout
+    department: B
+    class: WebScoutAgent
+    provider: brave
+    waves: [discovery, follow_up]
+    tools: [search:brave]
+    instruction: >-
+      Search Brave through SearXNG or a free-plan key, respecting its rate
+      limit.
+
+  - id: global_web
+    number: 10
+    name: Global Web Intelligence Agent
+    department: B
+    class: GlobalWebAgent
+    waves: [discovery, follow_up]
+    tools: [search:searxng, search:duckduckgo, search:wikipedia, search:wikidata]
+    instruction: >-
+      Discover official websites, reports, statistics portals, industry bodies
+      and primary documents (PDFs) rather than commentary about them.
+
+  - id: news
+    number: 11
+    name: News and Current Affairs Agent
+    department: B
+    class: NewsAgent
+    waves: [discovery, follow_up]
+    tools: [search:gdelt, search:searxng]
+    instruction: >-
+      Track recent developments and record publication dates precisely so that
+      temporal shifts can be detected.
+
+  - id: government
+    number: 12
+    name: Government and Regulatory Research Agent
+    department: B
+    class: GovernmentAgent
+    waves: [discovery, follow_up]
+    tools: [search:federal_register, search:world_bank, search:sec_edgar, search:duckduckgo, search:searxng]
+    instruction: >-
+      Search government, multilateral and regulatory sources: legislation,
+      filings, official statistics and policy documents.
+
+  - id: document_harvester
+    number: 13
+    name: Document Harvester
+    department: B
+    class: DocumentHarvesterAgent
+    waves: [collection, follow_up]
+    tools: [fetch]
+    instruction: >-
+      Retrieve the most relevant publicly accessible documents safely (SSRF
+      protection, size and type limits, robots.txt) and extract text with page
+      provenance.
+
+  - id: academic_scout
+    number: 14
+    name: Academic Literature Scout
+    department: C
+    class: AcademicScoutAgent
+    waves: [discovery, follow_up]
+    tools: [search:openalex, search:crossref, search:doaj, search:semantic_scholar]
+    instruction: >-
+      Find relevant scholarly literature across disciplines. Never invent a
+      paper, DOI, author or venue.
+
+  - id: scientific_scout
+    number: 15
+    name: Scientific Research Scout
+    department: C
+    class: ScientificScoutAgent
+    waves: [discovery]
+    tools: [search:arxiv, search:pubmed, search:europe_pmc]
+    instruction: >-
+      Search preprint servers and biomedical/scientific indexes for technical
+      and experimental work.
+
+  - id: empirical
+    number: 16
+    name: Empirical Research Agent
+    department: C
+    class: EmpiricalResearchAgent
+    waves: [discovery]
+    tools: [search:openalex, search:europe_pmc]
+    instruction: >-
+      Prioritise empirical studies with measurable outcomes: experiments,
+      surveys, panel data, field studies.
+
+  - id: citation_network
+    number: 17
+    name: Citation Network Agent
+    department: C
+    class: CitationNetworkAgent
+    waves: [analysis]
+    tools: [search:openalex, search:semantic_scholar]
+    instruction: >-
+      Identify influential papers and authors and follow citation links from
+      the most relevant works.
+
+  - id: methodology
+    number: 18
+    name: Methodology Review Agent
+    department: C
+    class: MethodologyAgent
+    waves: [analysis]
+    tools: [state]
+    instruction: >-
+      Classify study design, sample size, population and limitations of each
+      academic source, and flag weak designs.
+
+  - id: meta_analysis
+    number: 19
+    name: Meta-Analysis Agent
+    department: C
+    class: MetaAnalysisAgent
+    waves: [discovery]
+    tools: [search:openalex, search:europe_pmc, search:pubmed]
+    instruction: >-
+      Find systematic reviews and meta-analyses, which summarise many studies.
+
+  - id: contradiction_hunter
+    number: 20
+    name: Contradiction Hunter
+    department: D
+    class: ContradictionHunterAgent
+    waves: [counter_research]
+    tools: [search:duckduckgo, search:searxng, search:openalex]
+    instruction: >-
+      Take the most-supported claims and search specifically for sources that
+      reach the opposite conclusion.
+
+  - id: devils_advocate
+    number: 21
+    name: Devil's Advocate
+    department: D
+    class: DevilsAdvocateAgent
+    waves: [counter_research]
+    tools: [local_model, search:duckduckgo, search:openalex]
+    instruction: >-
+      Construct alternative explanations and challenge assumptions behind the
+      emerging conclusions. Search for evidence for those alternatives.
+
+  - id: negative_evidence
+    number: 22
+    name: Negative Evidence Scout
+    department: D
+    class: NegativeEvidenceAgent
+    waves: [counter_research]
+    tools: [search:openalex, search:duckduckgo, search:gdelt]
+    instruction: >-
+      Look for failures, null results, shutdowns, losses and unsuccessful
+      outcomes related to the topic.
+
+  - id: replication
+    number: 23
+    name: Replication Failure Agent
+    department: D
+    class: ReplicationAgent
+    waves: [counter_research]
+    tools: [search:openalex, search:crossref, search:europe_pmc]
+    instruction: >-
+      Investigate reproducibility: failed replications, retractions,
+      corrections and expressions of concern.
+
+  - id: critical_review
+    number: 24
+    name: Critical Review Agent
+    department: D
+    class: CriticalReviewAgent
+    waves: [analysis]
+    tools: [state]
+    instruction: >-
+      Flag overgeneralisation, conflicts of interest, promotional language,
+      missing baselines and unsupported causal claims.
+
+  - id: entity_intelligence
+    number: 25
+    name: Entity Intelligence Agent
+    department: E
+    class: EntityIntelligenceAgent
+    waves: [extraction]
+    tools: [nlp]
+    instruction: >-
+      Extract organisations, people, products, technologies, methods and
+      locations with the sources that mention them.
+
+  - id: claim_extractor
+    number: 26
+    name: Claim Extraction Agent
+    department: E
+    class: ClaimExtractionAgent
+    waves: [extraction, follow_up]
+    tools: [nlp]
+    instruction: >-
+      Extract atomic, factual, traceable claims with their exact excerpt,
+      page/section and qualifiers. Model output is never a claim.
+
+  - id: evidence_verifier
+    number: 27
+    name: Evidence Verification Agent
+    department: E
+    class: EvidenceVerificationAgent
+    waves: [verification]
+    tools: [nlp, fetch]
+    instruction: >-
+      Check each important claim against its original retrieved text and
+      against independent sources, then assign a verification status.
+
+  - id: quantitative
+    number: 28
+    name: Quantitative Intelligence Agent
+    department: E
+    class: QuantitativeAgent
+    waves: [extraction]
+    tools: [nlp]
+    instruction: >-
+      Extract numeric evidence with units, periods and populations and compare
+      estimates of the same metric across sources.
+
+  - id: source_reliability
+    number: 29
+    name: Source Reliability Agent
+    department: E
+    class: SourceReliabilityAgent
+    waves: [analysis]
+    tools: [state]
+    instruction: >-
+      Assess each source's authority, type, methodology signals, recency and
+      independence with an explanation per factor.
+
+  - id: citation_verifier
+    number: 30
+    name: Citation Verification Agent
+    department: E
+    class: CitationVerifierAgent
+    waves: [verification]
+    tools: [search:crossref, nlp]
+    instruction: >-
+      Check that DOIs resolve to the claimed work and that citations in
+      retrieved documents match real records.
+
+  - id: disagreement
+    number: 31
+    name: Disagreement Resolution Agent
+    department: F
+    class: DisagreementAgent
+    waves: [debate]
+    tools: [nlp, local_model]
+    instruction: >-
+      Detect and classify disagreements between independent sources and run the
+      debate protocol. Never manufacture a contradiction or force a resolution.
+
+  - id: knowledge_graph
+    number: 32
+    name: Knowledge Graph Agent
+    department: F
+    class: KnowledgeGraphAgent
+    waves: [synthesis]
+    tools: [state]
+    instruction: >-
+      Link sources, claims, entities and angles with provenance-carrying edges.
+
+  - id: peer_review
+    number: 33
+    name: Cross-Agent Peer Review Agent
+    department: F
+    class: PeerReviewAgent
+    waves: [verification]   # the courtroom closes after evidence verification (stage 6 needs it)
+    tools: [state]
+    instruction: >-
+      Run the research courtroom: compare agents' conclusions, challenge weak
+      ones, and separate agent agreement from source agreement.
+
+  - id: synthesis
+    number: 34
+    name: Research Synthesis Agent
+    department: F
+    class: SynthesisAgent
+    waves: [synthesis]
+    tools: [local_model, state]
+    instruction: >-
+      Integrate findings into themes. Every sentence must cite claim IDs that
+      exist; distinguish fact, interpretation and uncertainty.
+
+  - id: report_generator
+    number: 35
+    name: Final Report Generator
+    department: F
+    class: ReportGeneratorAgent
+    waves: [synthesis]
+    tools: [state, export]
+    instruction: >-
+      Produce the executive report, literature review, evidence dossier,
+      disagreement matrix and datasets in the requested formats.
+
+  - id: research_auditor
+    number: 36
+    name: Research Auditor
+    department: F
+    class: ResearchAuditorAgent
+    waves: [synthesis]
+    tools: [state]
+    instruction: >-
+      Audit the final outputs: every cited claim and reference must resolve to
+      a retrieved record; report any that do not.

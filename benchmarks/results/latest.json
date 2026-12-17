@@ -1,0 +1,67 @@
+{
+  "measured_at": "2026-12-16T22:40:23",
+  "machine": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.11.15",
+  "polarity": {
+    "n": 30,
+    "accuracy": 0.967,
+    "errors": [
+      {
+        "text": "Regulatory uncertainty is a barrier to adoption in the EU.",
+        "expected": "critical",
+        "got": "mixed"
+      }
+    ]
+  },
+  "claim_detection": {
+    "n": 28,
+    "precision": 1.0,
+    "recall": 0.867,
+    "f1": 0.929,
+    "tp": 13,
+    "fp": 0,
+    "fn": 2,
+    "errors": [
+      {
+        "text": "Government procurement programmes for AI services in India expanded in 2024.",
+        "expected": true
+      },
+      {
+        "text": "Investors remain skeptical that chatbot wrappers have durable competitive advantages.",
+        "expected": true
+      }
+    ]
+  },
+  "contradiction_detection": {
+    "n": 20,
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1": 0.947,
+    "tp": 9,
+    "fp": 0,
+    "fn": 1,
+    "errors": [
+      {
+        "a": "Vertical AI applications grew revenue faster than horizontal chatbot products.",
+        "b": "Vertical AI applications grew revenue more slowly than horizontal chatbot products.",
+        "expected": true
+      }
+    ]
+  },
+  "offline_pipeline": {
+    "corpus": "synthetic offline fixture (tests/fixtures/mock_web.py), deterministic mode",
+    "seconds": 0.73,
+    "status": "completed",
+    "counts": {
+      "sources": 9,
+      "documents": 4,
+      "claims": 16,
+      "claims_verified": 5,
+      "contradictions": 2,
+      "entities": 23,
+      "searches": 112,
+      "gaps": 22
+    }
+  },
+  "total_seconds": 0.99
+}

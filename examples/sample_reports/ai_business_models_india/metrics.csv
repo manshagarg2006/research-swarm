@@ -1,0 +1,115 @@
+claim_id,source_id,kind,unit,value,normalized,raw,context,time_period,geography
+clm_0ba46cb1f443ed2f,src_5a076b9138be28c0,percent,%,1.0,1.0,1 percent,", energy, and transportation sectors found that AI would boost GDP by 1 percent under all scenarios it examined, with even more s",,
+clm_6e71d4de83296a8a,src_5a076b9138be28c0,currency,INR,117.0,117.0,rs 117,"clude India, Mexico, Kenya, Malaysia, UAE, and South Korea, among others 117 ).",,"India, Mexico, Kenya, Malaysia, UAE, South Korea"
+clm_ededf383b0a8f77e,src_5a076b9138be28c0,duration,years,70.0,70.0,70 years,Artificial intelligence (AI) was established as a discipline some 70 years ago.,,
+clm_a27c18a1e2624476,src_f66fd3164b09b091,percent,%,1.0,1.0,1 percent,", energy, and transportation sectors found that AI would boost GDP by 1 percent under all scenarios it examined, with even more s",,
+clm_4ff9d93cceb405dd,src_f66fd3164b09b091,currency,INR,117.0,117.0,rs 117,"clude India, Mexico, Kenya, Malaysia, UAE, and South Korea, among others 117 ).",,"India, Mexico, Kenya, Malaysia, UAE, South Korea"
+clm_91eee4185d37f9c9,src_f66fd3164b09b091,duration,years,70.0,70.0,70 years,Artificial intelligence (AI) was established as a discipline some 70 years ago.,,
+clm_48c4078412b8dc38,src_5a076b9138be28c0,percent,%,82.0,82.0,82 percent,Business Value underlines this ambivalence of the business community: 82 percent of enterprises surveyed are considering AI adopti,,
+clm_48c4078412b8dc38,src_5a076b9138be28c0,percent,%,60.0,60.0,60 percent,"adoption, attracted by the technology’s value creation potential, yet 60 percent of those same companies fear liability issues, an",,
+clm_48c4078412b8dc38,src_5a076b9138be28c0,percent,%,63.0,63.0,63 percent,"al, yet 60 percent of those same companies fear liability issues, and 63 percent say they lack the skills to harness AI’s potentia",,
+clm_022d140fe2295156,src_9e5c96847777e240,currency,USD,16.0,16000000000.0,$16 billion,"obal spending on IT governance and risk management projected to reach $16 billion by 2025, emerging technologies such as artificial",2025,global
+clm_8f37e7c995006eab,src_f66fd3164b09b091,percent,%,82.0,82.0,82 percent,Business Value underlines this ambivalence of the business community: 82 percent of enterprises surveyed are considering AI adopti,,
+clm_8f37e7c995006eab,src_f66fd3164b09b091,percent,%,60.0,60.0,60 percent,"adoption, attracted by the technology’s value creation potential, yet 60 percent of those same companies fear liability issues, an",,
+clm_8f37e7c995006eab,src_f66fd3164b09b091,percent,%,63.0,63.0,63 percent,"al, yet 60 percent of those same companies fear liability issues, and 63 percent say they lack the skills to harness AI’s potentia",,
+clm_ef74a856d3dd17b4,src_fc61b9d391971b4e,percent,%,85.0,85.0,85%,"In fact, industry surveys show that 85% of cybersecurity professionals say they believe t",,
+clm_ef74a856d3dd17b4,src_fc61b9d391971b4e,percent,%,87.0,87.0,87%,ter and smarter ways to exploit business systems; and that a whopping 87% of all organizations suffered at least one AI-bas,,
+clm_a58e9a5f0ec8d1ff,src_45d55101417ffcec,percent,%,40.0,40.0,40%,"s can save millions in procurement costs, reduce cycle times by up to 40%, and mitigate supplier risks [1].",,
+clm_d5b2bf16e43c081d,src_5a076b9138be28c0,percent,%,10.5,10.5,10.5 percent,a sector that is expected to grow at a compound annual growth rate of 10.5 percent in the next two years.,,India
+clm_2dca52f1457548e7,src_f66fd3164b09b091,percent,%,10.5,10.5,10.5 percent,a sector that is expected to grow at a compound annual growth rate of 10.5 percent in the next two years.,,India
+clm_bd50278ed46574a1,src_d10910cbdec22645,percent,%,5.8,5.8,5.8%,The results show that 5.8% of firms in Germany were actively using AI in the,2019,Germany
+clm_81de104c8116ad53,src_d10910cbdec22645,percent,%,6.0,6.0,6%,logies have been used in process innovation that contributed to about 6% of total annual cost savings of the German busine,,
+clm_65dd56e5258efef1,src_5a076b9138be28c0,multiple,x,30.0,30.0,30 times,"ced its Tensor Processing Unit, which has a processing power of 15 to 30 times that of a Graphical Processing Unit, a key comput",2018,
+clm_e5b4a887dfe3bbd0,src_5a076b9138be28c0,percent,%,95.0,95.0,95 percent,"As of 2018, 20 countries hosted 95 percent of worldwide AI enterprises, and only three of th",2018,global
+clm_b2462bf049f5d940,src_5a076b9138be28c0,currency,USD,24.0,24000000000.0,$24 billion,"merging markets between 2008–2017 excluding China and India were just $24 billion, compared with global flows to the United States",2008-2017,"China, India, global, United States"
+clm_b2462bf049f5d940,src_5a076b9138be28c0,currency,USD,694.0,694000000000.0,$694 billion,mpared with global flows to the United States over the same period of $694 billion (Figure 2.1).,2008-2017,"China, India, global, United States"
+clm_6faf04f42df05413,src_5a076b9138be28c0,currency,USD,38.0,38000000000000.0,$38 trillion,"PricewaterhouseCoopers predicts China’s GDP will reach $38 trillion by 2030, with $7 trillion of that coming from AI",2030,China
+clm_6faf04f42df05413,src_5a076b9138be28c0,currency,USD,7.0,7000000000000.0,$7 trillion,"useCoopers predicts China’s GDP will reach $38 trillion by 2030, with $7 trillion of that coming from AI through new business creat",2030,China
+clm_ae297c70a63addab,src_f66fd3164b09b091,multiple,x,30.0,30.0,30 times,"ced its Tensor Processing Unit, which has a processing power of 15 to 30 times that of a Graphical Processing Unit, a key comput",2018,
+clm_60ba2a20f54c44c0,src_f66fd3164b09b091,percent,%,95.0,95.0,95 percent,"As of 2018, 20 countries hosted 95 percent of worldwide AI enterprises, and only three of th",2018,global
+clm_74b2d7ce48fd5cba,src_f66fd3164b09b091,currency,USD,24.0,24000000000.0,$24 billion,"merging markets between 2008–2017 excluding China and India were just $24 billion, compared with global flows to the United States",2008-2017,"China, India, global, United States"
+clm_74b2d7ce48fd5cba,src_f66fd3164b09b091,currency,USD,694.0,694000000000.0,$694 billion,mpared with global flows to the United States over the same period of $694 billion (Figure 2.1).,2008-2017,"China, India, global, United States"
+clm_140eedd3334a2ca8,src_f66fd3164b09b091,currency,USD,38.0,38000000000000.0,$38 trillion,"PricewaterhouseCoopers predicts China’s GDP will reach $38 trillion by 2030, with $7 trillion of that coming from AI",2030,China
+clm_140eedd3334a2ca8,src_f66fd3164b09b091,currency,USD,7.0,7000000000000.0,$7 trillion,"useCoopers predicts China’s GDP will reach $38 trillion by 2030, with $7 trillion of that coming from AI through new business creat",2030,China
+clm_cc9d68814afbeb9b,src_7e25a355840c4d34,percent,%,35.0,35.0,35%,"that hybrid models reduce mean absolute percentage error (MAPE) by 20–35% compared to standalone models ( Guo et al., 2021",2021,
+clm_0e2db353bbe8cfba,src_fc61b9d391971b4e,percent,%,85.0,85.0,85%,85% of cybersecurity professionals credit generative,,
+clm_0359c37fb5dc8fe3,src_267f98725093196d,percent,%,2.42,2.42,2.42%,"Other key contributors include the University of Tehran (2.42%), the Indian Institute of Management (IIM) System",,
+clm_0359c37fb5dc8fe3,src_267f98725093196d,percent,%,1.91,1.91,1.91%,"y of Tehran (2.42%), the Indian Institute of Management (IIM) System (1.91%), and NEOMA Business School (1.91%), all of which",,
+clm_0359c37fb5dc8fe3,src_267f98725093196d,percent,%,1.91,1.91,1.91%,"y of Tehran (2.42%), the Indian Institute of Management (IIM) System (1.91%), and NEOMA Business School (1.91%), all of which",,
+clm_68a24e680b5d19c6,src_267f98725093196d,percent,%,97.22,97.22,97.22%,"ning to a RF (CSL-RF) model | Improved prediction accuracy (Accuracy: 97.22%, AUC:",2022,
+clm_fc8900b6a48cf957,src_267f98725093196d,percent,%,87.44,87.44,87.44%,s multiview graph learning | Improved forecasting accuracy (Accuracy: 87.44%).,2021,
+clm_37d9397be2a63fa8,src_fc61b9d391971b4e,percent,%,87.0,87.0,87%,Synthesized survey findings show that 87% of organizations faced an AI-fueled cyberattack l,,
+clm_37d9397be2a63fa8,src_fc61b9d391971b4e,percent,%,80.0,80.0,80%,"cyberattack last year, AI-generated phishing has now become more than 80% of the observed phishing emails.",,
+clm_a69fe7121e556af5,src_fc61b9d391971b4e,percent,%,87.0,87.0,87%,"According to survey data, 87% of organizations have suffered an AI-powered cybe",,
+clm_a69fe7121e556af5,src_fc61b9d391971b4e,duration,months,12.0,12.0,12 months,"f organizations have suffered an AI-powered cyberattack over the last 12 months, and 78% of chief information security officers (",,
+clm_a69fe7121e556af5,src_fc61b9d391971b4e,percent,%,78.0,78.0,78%,"have suffered an AI-powered cyberattack over the last 12 months, and 78% of chief information security officers (CISOs) sa",,
+clm_1fb70f26e3f3a257,src_05bd508f0566cb4c,currency,USD,600.0,600000000000.0,$600 billion,"The global sports industry, valued at over $600 billion, encompasses a vast network of procurement activi",,global
+clm_834a0473e4da800a,src_5488e3acc7cde892,currency,USD,7000000.0,7000000.0,"$7,000,000","nant in their field of operation, and have total annual revenue below $7,000,000.",,
+clm_32f674057f1a2db9,src_5b4a31f1af1047a2,count,employees,105.0,105.0,105 employees,llected using a standardized questionnaire from a purposive sample of 105 employees.,,
+clm_c364ea9a0e5510b7,src_d10910cbdec22645,currency,EUR,16.0,16000000000.0,€16 billion,al sales with world-first product innovations in these firms of about €16 billion (i.e.,,
+clm_bade403db9b21164,src_fc61b9d391971b4e,percent,%,26.0,26.0,26%,"Perhaps most importantly, just 26% of respondents say they are very confident in bei",,
+clm_bade403db9b21164,src_fc61b9d391971b4e,percent,%,60.0,60.0,60%,"confident in being able to spot sophisticated AI-driven attacks, and 60% say they are well prepared in general — but this",,
+clm_74d2eabd74b98913,src_9e5c96847777e240,percent,%,83.0,83.0,83%,sue | Winter 2025 Summer 2025 1088 Results : The review revealed that 83% of organizations reported significant governance,2025,
+clm_74d2eabd74b98913,src_9e5c96847777e240,percent,%,68.0,68.0,68%,"nificant governance challenges due to technological disruption, while 68% indicated a transition toward decentralized gover",2025,
+clm_e910420d7c42019e,src_9e5c96847777e240,percent,%,95.0,95.0,95%,"al Network and Gradient Boosting models performed the best, attesting 95% and 93% accuracy, respectively.",,
+clm_e910420d7c42019e,src_9e5c96847777e240,percent,%,93.0,93.0,93%,"rk and Gradient Boosting models performed the best, attesting 95% and 93% accuracy, respectively.",,
+clm_3a03b09d944552c6,src_9e5c96847777e240,count,kwh,800.0,800.0,800 kWh,"t capability of 1,200 TPS; its own energy efficiency is quite high at 800 kWh, which is 30% less than PBFT and other traditiona",,
+clm_3a03b09d944552c6,src_9e5c96847777e240,percent,%,30.0,30.0,30%,"200 TPS; its own energy efficiency is quite high at 800 kWh, which is 30% less than PBFT and other traditional models.",,
+clm_1cf6b8cd0d87919b,src_9e5c96847777e240,percent,%,66.0,66.0,66%,"ansaction throughput was only 900 TPS, but fault tolerance as high as 66%, and the PBFT mechanism can also recover normal,",,
+clm_0f2fd830b46537eb,src_a8cd22bc423231ba,percent,%,30.0,30.0,30%,"To address these challenges, a balanced approach with 30% AI and 70% human involvement is needed to ensure",,
+clm_0f2fd830b46537eb,src_a8cd22bc423231ba,percent,%,70.0,70.0,70%,"To address these challenges, a balanced approach with 30% AI and 70% human involvement is needed to ensure that growth",,
+clm_b7050efea40617b9,src_a8cd22bc423231ba,percent,%,50.0,50.0,50%,"d fertilizers more wisely, leading to productivity increases of 30 to 50% in certain areas.",,
+clm_793c860a4acaf02f,src_7562ff47e5a27b31,count,firms,300000.0,300000.0,"300,000 firms","The module collects data from over 300,000 firms on the use of five advanced technologies: AI, rob",,
+clm_dda87cbe24ab725c,src_a9fd4048f92f0d5e,percent,%,3.7,3.7,3.7%,"During this period, bi-weekly estimates of AI use rate rose from 3.7% to 5.4%, with an expected rate of about 6.6% by e",2024,
+clm_dda87cbe24ab725c,src_a9fd4048f92f0d5e,percent,%,5.4,5.4,5.4%,"ing this period, bi-weekly estimates of AI use rate rose from 3.7% to 5.4%, with an expected rate of about 6.6% by early Fal",2024,
+clm_dda87cbe24ab725c,src_a9fd4048f92f0d5e,percent,%,6.6,6.6,6.6%,"of AI use rate rose from 3.7% to 5.4%, with an expected rate of about 6.6% by early Fall 2024.",2024,
+clm_870a65345a7ddba4,src_c44744828e230523,count,firms,2.0,2000000000.0,2B firms,"Employing an analysis of six leading B2B firms engaged in digital servitization, we conceptualiz",,
+clm_d9b2bd12e78804f5,src_103a1caa88d634c3,percent,%,10.9,10.9,10.9%,"reports that a machine translation upgrade raised exports on eBay by 10.9%, which its authors describe as equivalent to redu",,
+clm_d9b2bd12e78804f5,src_103a1caa88d634c3,percent,%,26.1,26.1,26.1%,e as equivalent to reducing the distance between trading countries by 26.1%.,,
+clm_aed89c9d1200caea,src_0989684f75662139,percent,%,3.3,3.3,3.3 percent,"For instance, between 2017 and 2018, only 3.3 percent of the world’s $580 billion in global climate fin",2017-2018,"global, Africa"
+clm_aed89c9d1200caea,src_0989684f75662139,currency,USD,580.0,580000000000.0,$580 billion,"For instance, between 2017 and 2018, only 3.3 percent of the world’s $580 billion in global climate finance flows was invested in S",2017-2018,"global, Africa"
+clm_af78256869429d6a,src_0989684f75662139,currency,USD,16.8,16800000000000.0,US$16.8 trillion,"obal financial crisis in 2008, with negative yielding debt peaking at US$16.8 trillion as of August 2019, emerging market corporate debt",2008-2019,"global, United States"
+clm_3be193b67fdd8b93,src_0989684f75662139,percent,%,5.5,5.5,5.5 percent,Emerging market hard currency corporate bonds yielded an average 5.5 percent over the three years between 2017 and 2020.,2017-2020,
+clm_31d1a88b5e3b6ee9,src_0989684f75662139,currency,USD,28.0,28000000000.0,$28 billion,ount of assets under management in emerging market-domiciled funds is $28 billion; less than 3 percent of that total integrates ESG,,
+clm_31d1a88b5e3b6ee9,src_0989684f75662139,percent,%,3.0,3.0,3 percent,nagement in emerging market-domiciled funds is $28 billion; less than 3 percent of that total integrates ESG.,,
+clm_d220ad540f16b2fa,src_0989684f75662139,currency,USD,58.2,58200000000.0,$58.2 billion,"In the Middle East and North Africa region, there are $58.2 billion of assets under management in ESG products in eme",,"Middle East, Africa"
+clm_d220ad540f16b2fa,src_0989684f75662139,currency,USD,423.0,423000000000.0,$423 billion,"sets under management in ESG products in emerging markets, dwarfed by $423 billion in developed markets in the region.",,"Middle East, Africa"
+clm_066f3bce9097ae4e,src_0989684f75662139,currency,USD,8.3,8300000000.000001,$8.3 billion,"For Asia Pacific, these numbers are $8.3 billion in the emerging markets and $166.7 billion in the",,Asia
+clm_066f3bce9097ae4e,src_0989684f75662139,currency,USD,166.7,166700000000.0,$166.7 billion,"a Pacific, these numbers are $8.3 billion in the emerging markets and $166.7 billion in the developed markets.",,Asia
+clm_f7b4e46addd6df63,src_0989684f75662139,percent,%,12.0,12.0,12 percent,This figure is three times higher (12 percent) for bonds in emerging markets.,,
+clm_70cdf81c44bde41c,src_0989684f75662139,percent,%,16.0,16.0,16 percent,ESG equity product share in emerging economies is 16 percent compared with 13 percent in developed equity mark,,
+clm_70cdf81c44bde41c,src_0989684f75662139,percent,%,13.0,13.0,13 percent,quity product share in emerging economies is 16 percent compared with 13 percent in developed equity markets.,,
+clm_86bd558a28c2f7dd,src_0989684f75662139,percent,%,31.2,31.2,31.2 percent,the largest issuers of hard-currency bonds in emerging markets with a 31.2 percent market share.,2020,
+clm_da1e0de13dccca21,src_5f4701423822fdb2,count,employees,421.0,421.0,421 employees,dy employs structural equation modeling on survey data collected from 421 employees across various industries operating in Egypt.,,Egypt
+clm_203278364a9a81d7,src_267f98725093196d,percent,%,1.78,1.78,1.78%,"Gupta S leads the field with 1.78% of the 778 publications, followed by Liu YK (1.53",,
+clm_203278364a9a81d7,src_267f98725093196d,percent,%,1.53,1.53,1.53%,"ads the field with 1.78% of the 778 publications, followed by Liu YK (1.53%) and Brintrup A (1.40%), who have contributed sub",,
+clm_203278364a9a81d7,src_267f98725093196d,percent,%,1.4,1.4,1.40%,"% of the 778 publications, followed by Liu YK (1.53%) and Brintrup A (1.40%), who have contributed substantially to advancing",,
+clm_21219d5c31cc7844,src_267f98725093196d,percent,%,97.22,97.22,97.22%,"arning to a RF (CSL-RF) model Improved prediction accuracy (Accuracy: 97.22%, AUC:",2022,
+clm_a2f6154bb29bc5ad,src_267f98725093196d,percent,%,87.44,87.44,87.44%,ous multiview graph learning Improved forecasting accuracy (Accuracy: 87.44%).,2021,
+clm_02ff51d96851a105,src_267f98725093196d,percent,%,14.46,14.46,14.46%,et al. ( 2023 ) Various DL approaches DL models improved accuracy by 14.46% (Softmax:,2023,
+clm_738046fa0a97c21a,src_267f98725093196d,percent,%,91.67,91.67,91.67%,"incorporating XGBoost, SMOTENC, and RF models (overall accuracy rate 91.67% and the average percentage error is 6.39%).",2022,
+clm_738046fa0a97c21a,src_267f98725093196d,percent,%,6.39,6.39,6.39%,els (overall accuracy rate 91.67% and the average percentage error is 6.39%).,2022,
+clm_27b89e98f9830900,src_9e5c96847777e240,percent,%,70.0,70.0,70%,AI-powered decision-making tools are projected to be adopted by over 70% of large enterprises for IT governance functions,2025,
+clm_07f041773682d8ca,src_041ea06b01a6d1ca,percent,%,7.0,7.0,7%,I find that adoption remains overall low (only around 7% of firms currently use AI).,,
+clm_0b2958bff2ecb277,src_103a1caa88d634c3,percent,%,40.0,40.0,40%,"hat AI could raise cross-border trade in goods and services by nearly 40% by 2040, but only with enabling policies, and war",2040,
+clm_ddd3d9834de2aff0,src_05bd508f0566cb4c,percent,%,40.0,40.0,40%,"procurement adoption in sports can reduce procurement cycle times by 40% (industry report), achieve cost savings of up to",,
+clm_ddd3d9834de2aff0,src_05bd508f0566cb4c,percent,%,20.0,20.0,20%,"t cycle times by 40% (industry report), achieve cost savings of up to 20% (industry report), and improve overall supply cha",,
+clm_5fe32451a03aa6be,src_99932ba2eb162787,duration,months,36.0,36.0,36 months,A funding (binary: either achieved or not achieved within a period of 36 months).,,
+clm_5c0fde649596f3fd,src_b7054b40356509b1,count,employees,388.0,388.0,388 employees,Data collected from 388 employees from the banks were utilized in an empirical stud,,
+clm_34aa836ffb54e6bf,src_205dae88c73011e6,percent,%,63.3,63.3,63.3%,"s are crucial for economic development, yet European SMEs account for 63.3% of total CO2 firms emissions.",,
+clm_34aa836ffb54e6bf,src_205dae88c73011e6,count,firms,2.0,2.0,2 firms,"economic development, yet European SMEs account for 63.3% of total CO2 firms emissions.",,
+clm_cb1acfa8e7619c7a,src_205dae88c73011e6,count,firms,4002.0,4002.0,"4,002 firms","Cluster 2 (4,002 firms) is the least environmentally proactive group, pr",,
+clm_cb1acfa8e7619c7a,src_205dae88c73011e6,percent,%,21.14,21.14,21.14%,"ive group, predominantly selling products directly to consumers, with 21.14% taking no environmental action at all.",,
+clm_fcc1b9ba1e07240b,src_205dae88c73011e6,count,firms,3811.0,3811.0,"3,811 firms","Cluster 3 (3,811 firms) is the most active and diverse group, exhibiting",,
+clm_96f1d4b4a3fe12c0,src_3f300cd562c75762,count,firms,850000.0,850000.0,"850,000 firms","The 2018 ABS is a large, nationally representative sample of over 850,000 firms covering all private, nonfarm sectors of the econ",2018,
+clm_b4f3fa362bee08e2,src_7562ff47e5a27b31,percent,%,11.4,11.4,11.4%,"In particular, the use of these technologies is associated with a 11.4% higher labor productivity, which accounts for 20-",,
+clm_b4f3fa362bee08e2,src_7562ff47e5a27b31,percent,%,30.0,30.0,30%,"ociated with a 11.4% higher labor productivity, which accounts for 20-30% of the difference in labor productivity between l",,
+clm_4c80eae206517e76,src_11ca893b68d91345,percent,%,25.0,25.0,25%,"atrophy, and strategic homogenization—which are associated with a 15–25% higher macroeconomic volatility (95% CI: 12.4–27.",,
+clm_4c80eae206517e76,src_11ca893b68d91345,percent,%,95.0,95.0,95%,n—which are associated with a 15–25% higher macroeconomic volatility (95% CI: 12.4–27.8%).,,
+clm_4c80eae206517e76,src_11ca893b68d91345,percent,%,27.8,27.8,27.8%,ssociated with a 15–25% higher macroeconomic volatility (95% CI: 12.4–27.8%).,,
+clm_bcee1e89d9e1ab47,src_fd2911abcbcaccae,percent,%,20.8,20.8,20.8%,"ibility: the share of fully or largely reproducible papers rises from 20.8% before DA-RT adoption to 82.5% after, and conditi",,
+clm_bcee1e89d9e1ab47,src_fd2911abcbcaccae,percent,%,82.5,82.5,82.5%,"largely reproducible papers rises from 20.8% before DA-RT adoption to 82.5% after, and conditional on accessible replication",,
+clm_bcee1e89d9e1ab47,src_fd2911abcbcaccae,percent,%,92.1,92.1,92.1%,"n to 82.5% after, and conditional on accessible replication packages, 92.1% of papers are fully or largely reproducible (234/",,
+clm_721b1ae017832ea5,src_5488e3acc7cde892,duration,days,30.0,30.0,30 days,ary of the Commission and placed on the public record for a period of 30 days.,2026,United States
+clm_1a1751f48c7b948c,src_7562ff47e5a27b31,percent,%,64.0,64.0,64%,"However, because larger firms are much more likely to adopt them, 12-64%of US workers and 22-72% of manufacturing workers",,United States
+clm_1a1751f48c7b948c,src_7562ff47e5a27b31,percent,%,72.0,72.0,72%,"firms are much more likely to adopt them, 12-64%of US workers and 22-72% of manufacturing workers are exposed to these tec",,United States

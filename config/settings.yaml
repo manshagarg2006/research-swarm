@@ -1,0 +1,48 @@
+# Research Swarm global settings. Every value can be overridden with an
+# environment variable named RS_<SECTION>__<KEY> (double underscore), e.g.
+# RS_OLLAMA__BASE_URL=http://127.0.0.1:11434
+app:
+  data_dir: data              # SQLite database, cache and document store
+  runs_dir: runs              # per-run checkpoints and reports
+  log_level: INFO
+  # Sent in the User-Agent of every outbound request. Some sources (SEC EDGAR,
+  # OpenAlex polite pool, Crossref) ask automated clients for a contact
+  # address. Leave empty unless you want to add your own.
+  contact_email: ""
+
+ollama:
+  enabled: true               # still optional: everything falls back to deterministic NLP
+  base_url: http://127.0.0.1:11434
+  timeout_seconds: 180
+  max_retries: 1
+  max_concurrent_generations: 1
+
+search:
+  request_timeout_seconds: 20
+  max_retries: 2
+  cache_ttl_hours: 72
+  results_per_query: 10
+  searxng_url: ""             # e.g. http://localhost:8888 for a self-hosted instance
+  respect_robots_txt: true
+
+ingestion:
+  max_document_mb: 25
+  fetch_timeout_seconds: 25
+  max_redirects: 5
+  allowed_schemes: [http, https]
+  ocr_enabled: true           # used only if the tesseract binary is installed
+
+performance:
+  profile: auto               # auto | lightweight | balanced | high_capacity
+  profiles:
+    lightweight:   {max_concurrent_agents: 2, max_concurrent_fetches: 2, max_local_model_calls: 1}
+    balanced:      {max_concurrent_agents: 4, max_concurrent_fetches: 4, max_local_model_calls: 1}
+    high_capacity: {max_concurrent_agents: 8, max_concurrent_fetches: 8, max_local_model_calls: 2}
+
+dashboard:
+  host: 127.0.0.1
+  port: 8765
+
+security:
+  block_private_networks: true
+  max_text_chars_per_document: 400000

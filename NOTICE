@@ -1,0 +1,12 @@
+Research Swarm
+Copyright 2026 Research Swarm contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party components are used under their own licences. Notably:
+- PyMuPDF (optional extra "pdf") is licensed under AGPL-3.0 (or a commercial licence from Artifex).
+  It is not installed unless you request the extra. Without it, PDF text extraction uses pypdf (BSD-3-Clause)
+  and PDF report export is skipped.
+- Local language models run through Ollama are subject to their own licences (shown by
+  `research-swarm models list`).
+- Search providers' content is subject to each provider's terms (docs/SEARCH_SOURCES.md).

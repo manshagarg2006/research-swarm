@@ -1,0 +1,30 @@
+{"text": "Usage-based pricing increased gross margins by 18% for AI software firms.", "label": "supportive"}
+{"text": "Compute costs rose sharply in 2024, squeezing margins for model providers.", "label": "critical"}
+{"text": "Inference costs per token fell by 80% between 2022 and 2024.", "label": "supportive"}
+{"text": "Customer churn increased after the price change.", "label": "critical"}
+{"text": "Revenue declined 12% year on year for the chatbot segment.", "label": "critical"}
+{"text": "The vertical AI vendor reached profitability within three years.", "label": "supportive"}
+{"text": "Several startups shut down after failing to raise follow-on funding.", "label": "critical"}
+{"text": "Adoption among Indian SMEs grew to 31% in 2024.", "label": "supportive"}
+{"text": "The subscription model did not improve retention.", "label": "critical"}
+{"text": "Fraud losses dropped by a third after deploying the model.", "label": "supportive"}
+{"text": "The company reported quarterly results on 3 March.", "label": "neutral"}
+{"text": "The survey covered 1,200 firms in 14 countries.", "label": "neutral"}
+{"text": "Outcome-based pricing improved customer retention by 25%.", "label": "supportive"}
+{"text": "Latency increased when requests were routed to the larger model.", "label": "critical"}
+{"text": "The wrapper startups lack durable competitive advantages.", "label": "critical"}
+{"text": "Open-source models reduce licensing costs for startups.", "label": "supportive"}
+{"text": "There was no significant effect on productivity.", "label": "critical"}
+{"text": "Error rates fell after fine-tuning on domain data.", "label": "supportive"}
+{"text": "Funding for generative AI startups doubled in 2023.", "label": "supportive"}
+{"text": "Valuations collapsed for consumer AI apps in 2025.", "label": "critical"}
+{"text": "The marketplace model is unsustainable without subsidies.", "label": "critical"}
+{"text": "Government procurement of AI services expanded in India.", "label": "supportive"}
+{"text": "Profit margins narrowed as GPU prices rose.", "label": "critical"}
+{"text": "The startup cut its burn rate by half while sales grew.", "label": "supportive"}
+{"text": "The report was released by the ministry in November.", "label": "neutral"}
+{"text": "Demand for AI copilots weakened in the second half of the year.", "label": "critical"}
+{"text": "Accuracy improved by 9 percentage points with retrieval augmentation.", "label": "supportive"}
+{"text": "Regulatory uncertainty is a barrier to adoption in the EU.", "label": "critical"}
+{"text": "The firm's earnings rose despite higher compute expenses.", "label": "mixed"}
+{"text": "Revenue grew but losses widened.", "label": "mixed"}

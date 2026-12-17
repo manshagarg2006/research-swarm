@@ -1,0 +1,348 @@
+[
+  {
+    "id": "thm_511f5af3b3f7f317",
+    "angle": "Global Model Mapping",
+    "summary": "141 claims from 40 sources address 'Global Model Mapping'. The evidence is predominantly favourable (55 supportive, 10 critical, 8 mixed, 68 neutral). Evidence strength: moderate; 2 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "moderate",
+    "paragraph": "The evidence suggests that AI is a transformative technology impacting various business functions, such as procurement, where it can optimize spending and reduce cycle times [clm_1455535522b926a1, clm_a58e9a5f0ec8d1ff]. Furthermore, AI is noted for its potential to enhance efficiency, agility, and sustainability across sectors [clm_47880f45900aa42a]. Research indicates that AI-enabled technologies are being explored in areas like social commerce [clm_77997101f6d7168f] and smart buildings [clm_9a34982756114db7]. While some studies employ advanced methodologies like PLS-SEM [clm_73b1b5e4f0b08d20] or qualitative research [clm_5c81328720776d79], there is an interpretation that the literature on sustainable business models has not fully integrated the impact of digital imperatives [clm_b5e2e15d553b6956]. The scope of these emerging models, particularly concerning digital accountability within ESG, is an area of ongoing development [clm_ab8b71c4fddd7a54].",
+    "supporting": [
+      "clm_5c81328720776d79",
+      "clm_73b1b5e4f0b08d20",
+      "clm_2afc33b79fca1c38",
+      "clm_a58e9a5f0ec8d1ff",
+      "clm_1455535522b926a1",
+      "clm_47880f45900aa42a"
+    ],
+    "opposing": [
+      "clm_5eb9b36c88ea8f09",
+      "clm_72a28f2e80f36564",
+      "clm_582d1a83b91056e9",
+      "clm_3b8202eee54a4f79",
+      "clm_b08a56f0b9dc60a3"
+    ],
+    "quantitative": [
+      "clm_2afc33b79fca1c38",
+      "clm_a58e9a5f0ec8d1ff",
+      "clm_1fb70f26e3f3a257",
+      "clm_7d48ff704ed08ed0",
+      "clm_722c14240d7d6830"
+    ],
+    "disputed": [],
+    "uncertainty": [],
+    "n_claims": 141,
+    "n_sources": 40,
+    "in_contradiction": []
+  },
+  {
+    "id": "thm_d5929248f400018d",
+    "angle": "Sustainability Drivers",
+    "summary": "123 claims from 18 sources address 'Sustainability Drivers'. The evidence is predominantly favourable (45 supportive, 7 critical, 7 mixed, 64 neutral). Evidence strength: strong; 45 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "strong",
+    "paragraph": "The evidence suggests that AI and related technologies are driving significant transformations across various sectors, particularly in finance [clm_3c3ce73c0cab6d22] and in enhancing threat detection capabilities [clm_e11edad5a53b569d]. Specifically, Fintech firms are redesigning services by leveraging AI, Big Data, and Blockchain [clm_3c3ce73c0cab6d22]. Furthermore, AI and data analytics are noted as key components for generating digital transformation and improving financial management performance in developing countries [clm_cf26929f8f4eaaa1, clm_441b2fe7e6e3c48d]. Some findings indicate that key drivers include algorithmic advances and the evolution of sustainability reporting standards [clm_afa79b2656cc5520]. Uncertainty exists regarding the direct link between these technological adoptions and the specific commercial sustainability of emerging AI business models in India, as the provided claims cover diverse geographical and methodological contexts [clm_0cb8b1857e2884a5, clm_fcca79bc79853cc6, clm_be87afae0c8a9ebc].",
+    "supporting": [
+      "clm_0cb8b1857e2884a5",
+      "clm_8827847b0ace2a23",
+      "clm_3c3ce73c0cab6d22",
+      "clm_a865d0b8f2163c1c",
+      "clm_fcca79bc79853cc6",
+      "clm_be87afae0c8a9ebc"
+    ],
+    "opposing": [
+      "clm_e11edad5a53b569d",
+      "clm_659b5d9883a9149a",
+      "clm_a8bf1bfb9e7a6816",
+      "clm_1cb1782001d9bff2",
+      "clm_dda87cbe24ab725c"
+    ],
+    "quantitative": [
+      "clm_0cb8b1857e2884a5",
+      "clm_8827847b0ace2a23",
+      "clm_74d2eabd74b98913",
+      "clm_fcca79bc79853cc6",
+      "clm_be87afae0c8a9ebc"
+    ],
+    "disputed": [],
+    "uncertainty": [],
+    "n_claims": 123,
+    "n_sources": 18,
+    "in_contradiction": []
+  },
+  {
+    "id": "thm_46cd81a7b113b0a1",
+    "angle": "Economic Viability Analysis",
+    "summary": "102 claims from 21 sources address 'Economic Viability Analysis'. The evidence is predominantly favourable (36 supportive, 8 critical, 7 mixed, 51 neutral). Evidence strength: strong; 25 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "strong",
+    "paragraph": "The evidence suggests that AI is a significant force reshaping business models, evolving beyond mere automation to become a key driver for sustainable growth [clm_3afeba042a62afe9]. AI technologies are impacting various sectors, including manufacturing [clm_ce6f0a8b53777b8d], and can alter B2B relationships [clm_bd798a2cda5c80dc]. Analyzing business models is crucial for understanding how value is generated [clm_23a84b1dfc433c30], and integrating AI with strategies like digital marketing is seen as essential for unlocking potential [clm_cdffec35e505eec7]. While some research focuses on studying AI software vendor business models [clm_275e0d3f76e9b3e0], the rapid advancement of AI means that the viability of any model requires longitudinal follow-up [clm_3a73ad2d6311d71e]. The sustainability of these models and the resulting competitive advantage are areas that require further investigation [clm_c165b50e7ef49a50].",
+    "supporting": [
+      "clm_3a73ad2d6311d71e",
+      "clm_23a84b1dfc433c30",
+      "clm_cdffec35e505eec7",
+      "clm_cf29e0b5faf8e730",
+      "clm_275e0d3f76e9b3e0",
+      "clm_bd798a2cda5c80dc"
+    ],
+    "opposing": [
+      "clm_cc82a4b07f229ea6",
+      "clm_8353e6650eaacb63",
+      "clm_b728b11211e805db",
+      "clm_4cda3bbf060ed67a",
+      "clm_aeff6b5a2912087d"
+    ],
+    "quantitative": [
+      "clm_23a84b1dfc433c30",
+      "clm_9df9133506d3b7af",
+      "clm_cdffec35e505eec7",
+      "clm_cf29e0b5faf8e730",
+      "clm_bd798a2cda5c80dc"
+    ],
+    "disputed": [],
+    "uncertainty": [],
+    "n_claims": 102,
+    "n_sources": 21,
+    "in_contradiction": []
+  },
+  {
+    "id": "thm_8cfc66e9cfeecf39",
+    "angle": "Competitive Advantage Sources",
+    "summary": "52 claims from 16 sources address 'Competitive Advantage Sources'. The evidence is predominantly favourable (26 supportive, 2 critical, 2 mixed, 22 neutral). Evidence strength: moderate; 0 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "moderate",
+    "paragraph": "The evidence suggests that Artificial Intelligence (AI) is increasingly viewed as a source of competitive advantage, particularly within operations and supply chain management (OSCM) [clm_f352192c88470db7]. Case studies indicate that AI's potential impact on business model innovation has been demonstrated [clm_b44748e8dad52ee2], and proposals for using AI to achieve competitive advantages in the digital economy have been formulated based on generalizations of practice [clm_0feb17766012aa7c]. Furthermore, AI adoption has shown tangible economic benefits, such as contributing to cost savings in the German business sector [clm_81de104c8116ad53]. However, the evidence contains areas of uncertainty, such as the need for further empirical insights regarding organizational behavioral mechanisms for AI adoption in SMEs [clm_8a0afbb47e126fee], and the general applicability of findings from specific geographical case studies [clm_e1717e677ffc3c24].",
+    "supporting": [
+      "clm_e1717e677ffc3c24",
+      "clm_0feb17766012aa7c",
+      "clm_b44748e8dad52ee2",
+      "clm_f352192c88470db7",
+      "clm_bd50278ed46574a1",
+      "clm_81de104c8116ad53"
+    ],
+    "opposing": [
+      "clm_a294c0affc51428f",
+      "clm_f0e9e3fc0240dd8e",
+      "clm_a902a22fc09ad8ce",
+      "clm_9f141d6b996b4d84"
+    ],
+    "quantitative": [
+      "clm_bd50278ed46574a1",
+      "clm_81de104c8116ad53",
+      "clm_a970cbe4bae899e8",
+      "clm_5c0fde649596f3fd",
+      "clm_da1e0de13dccca21"
+    ],
+    "disputed": [],
+    "uncertainty": [],
+    "n_claims": 52,
+    "n_sources": 16,
+    "in_contradiction": []
+  },
+  {
+    "id": "thm_c68b119561fbbd91",
+    "angle": "Indian Market Fit",
+    "summary": "98 claims from 11 sources address 'Indian Market Fit'. The evidence is mixed (24 supportive, 14 critical, 4 mixed, 56 neutral). Evidence strength: strong; 75 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "strong",
+    "paragraph": "The evidence suggests that AI integration significantly improves decision-making across various domains [clm_e4ed5478524af665]. Specific applications include leveraging AI technologies like machine learning and NLP to uncover data-driven insights and detect anomalies [clm_ecf777a832c668ca]. Furthermore, AI capabilities are being applied to enhance business analytics and financial forecasting for SMEs [clm_efca63fd3d872ead], and to support real-time decision-making through AI-integrated BI dashboards [clm_2fe1b855a070692d]. There is evidence that AI tools are being exploited in cyberattacks, with cybersecurity professionals linking the rise in attacks to generative AI [clm_ef74a856d3dd17b4], and that LLMs have transformed phishing economics [clm_af5b0f2d372381ce]. Uncertainty exists regarding the direct commercial sustainability or specific replicability of these models in India, as the provided claims focus on general technological advancements and academic reviews [clm_18087f5e3fc92cb5, clm_e260affc486e3a0a].",
+    "supporting": [
+      "clm_e4ed5478524af665",
+      "clm_ef74a856d3dd17b4",
+      "clm_af5b0f2d372381ce",
+      "clm_18087f5e3fc92cb5",
+      "clm_ecf777a832c668ca",
+      "clm_efca63fd3d872ead"
+    ],
+    "opposing": [
+      "clm_dc86b555475cab11",
+      "clm_4ef577effabfc07e",
+      "clm_77f15a48b5686d37",
+      "clm_f4c74f1bb2eb714a",
+      "clm_40f1ac5108014df9"
+    ],
+    "quantitative": [
+      "clm_e4ed5478524af665",
+      "clm_ef74a856d3dd17b4",
+      "clm_af5b0f2d372381ce",
+      "clm_18087f5e3fc92cb5",
+      "clm_ecf777a832c668ca"
+    ],
+    "disputed": [],
+    "uncertainty": [],
+    "n_claims": 98,
+    "n_sources": 11,
+    "in_contradiction": []
+  },
+  {
+    "id": "thm_99541f23cc5da517",
+    "angle": "Adaptation Pathways",
+    "summary": "21 claims from 5 sources address 'Adaptation Pathways'. The evidence is predominantly favourable (8 supportive, 0 critical, 0 mixed, 13 neutral). Evidence strength: moderate; 0 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "moderate",
+    "paragraph": "The evidence suggests that entrepreneurship is a key driver of economic growth in India, fostering innovative business models [clm_08c4d8eb218dee14]. Structural transformation is being catalyzed by government initiatives such as Digital India and Start-up India, leading to the expansion of the entrepreneurial ecosystem across sectors like fintech, agritech, and sustainability ventures [clm_ed6357f5e8c550b8]. Furthermore, AI is noted as a transforming force in various sectors, including public health [clm_faa18da959e9176e], with research examining its application and future directions in this field [clm_fd092a8bc0a00090]. However, there is uncertainty regarding the current linkage between local expertise and the ability of producers and entrepreneurs to jointly assess market trends and pinpoint emerging opportunities [clm_e67261786abec990]. Additionally, while some studies focus on the adaptation of business models within educational institutions [clm_293988c9aa8332cc], the direct link between these academic developments and the identification of commercially sustainable, replicable AI business models in India remains unclear.",
+    "supporting": [
+      "clm_08c4d8eb218dee14",
+      "clm_faa18da959e9176e",
+      "clm_fd092a8bc0a00090",
+      "clm_8d4efd4598be819a",
+      "clm_dc79aeff4713c147",
+      "clm_99622c8a9e6542f8"
+    ],
+    "opposing": [],
+    "quantitative": [
+      "clm_dc79aeff4713c147",
+      "clm_e7be297dd07dda4b"
+    ],
+    "disputed": [],
+    "uncertainty": [
+      "no counter-evidence was found, which may reflect search limits rather than consensus"
+    ],
+    "n_claims": 21,
+    "n_sources": 5,
+    "in_contradiction": []
+  },
+  {
+    "id": "thm_8abb949964678c39",
+    "angle": "Talent & Ecosystem Readiness",
+    "summary": "77 claims from 4 sources address 'Talent & Ecosystem Readiness'. The evidence is predominantly favourable (25 supportive, 7 critical, 1 mixed, 44 neutral). Evidence strength: strong; 50 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "strong",
+    "paragraph": "The evidence indicates that Artificial Intelligence (AI) and Machine Learning (ML) are core technologies with numerous industrial applications [clm_0cdfb5b4cd7a416c]. Advances in AI research, particularly in artificial neural networks, have ushered in a new era of deep Learning [clm_77f7f47f08c980ed]. Regarding talent and ecosystem readiness, specific institutions like the University of Tehran, IIM System, and NEOMA Business School have been noted for their contributions to AI-driven methodologies [clm_0359c37fb5dc8fe3]. Furthermore, the concept of a talent marketplace involves a digital system integrating learning/employment records, credential registries, and skill-based data [clm_d7dafc41eac85ab3]. Uncertainty exists in the direct applicability of U.S. small business size standards [clm_834a0473e4da800a] or the analytical challenges posed by the heterogeneity of climate-related corporate disclosures [clm_7725439a70383e04].",
+    "supporting": [
+      "clm_0cdfb5b4cd7a416c",
+      "clm_77f7f47f08c980ed",
+      "clm_0359c37fb5dc8fe3",
+      "clm_68a24e680b5d19c6",
+      "clm_834a0473e4da800a",
+      "clm_d7dafc41eac85ab3"
+    ],
+    "opposing": [
+      "clm_4b4b31859fa0061a",
+      "clm_bcf800836ca27a59",
+      "clm_d4f046c9efc7c75b",
+      "clm_eb03447ffd362289",
+      "clm_7725439a70383e04"
+    ],
+    "quantitative": [
+      "clm_0cdfb5b4cd7a416c",
+      "clm_77f7f47f08c980ed",
+      "clm_0359c37fb5dc8fe3",
+      "clm_68a24e680b5d19c6",
+      "clm_834a0473e4da800a"
+    ],
+    "disputed": [],
+    "uncertainty": [],
+    "n_claims": 77,
+    "n_sources": 4,
+    "in_contradiction": []
+  },
+  {
+    "id": "thm_51af1c56ffb38636",
+    "angle": "Policy & Regulation Impact",
+    "summary": "94 claims from 11 sources address 'Policy & Regulation Impact'. The evidence is predominantly favourable (28 supportive, 6 critical, 2 mixed, 58 neutral). Evidence strength: moderate; 0 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "moderate",
+    "paragraph": "The evidence suggests that AI holds significant potential for economic growth, with one study indicating that AI could boost GDP by 1 percent across various sectors, including those in developing Asian nations [clm_0ba46cb1f443ed2f, clm_a27c18a1e2624476]. Furthermore, AI's application can yield substantial insights and benefits for businesses [clm_518347e10b9b5433], and it has the potential to assist investors with ESG data challenges [clm_b176afb83c994cc3]. However, the current state of AI adoption in India is presented as lagging compared to other nations, with data showing a low number of AI startups as of 2018 [clm_ab61f7c298273b04, clm_61ceee648cb5f3ba]. Uncertainty exists regarding the direct impact of AI adoption on labor productivity, as one analysis found no statistically significant impact using fixed effects estimation [clm_05ee8e8913e54ca9].",
+    "supporting": [
+      "clm_ab61f7c298273b04",
+      "clm_0ba46cb1f443ed2f",
+      "clm_61ceee648cb5f3ba",
+      "clm_a27c18a1e2624476",
+      "clm_c9a9cac94513b114",
+      "clm_15f6b4ed1bd62d6e"
+    ],
+    "opposing": [
+      "clm_b176afb83c994cc3",
+      "clm_af78256869429d6a",
+      "clm_05ee8e8913e54ca9",
+      "clm_53e0693f56bd893e",
+      "clm_982f7160bba22f2f"
+    ],
+    "quantitative": [
+      "clm_ab61f7c298273b04",
+      "clm_0ba46cb1f443ed2f",
+      "clm_61ceee648cb5f3ba",
+      "clm_a27c18a1e2624476",
+      "clm_c9a9cac94513b114"
+    ],
+    "disputed": [],
+    "uncertainty": [],
+    "n_claims": 94,
+    "n_sources": 11,
+    "in_contradiction": []
+  },
+  {
+    "id": "thm_3185d6d01bd7c692",
+    "angle": "risks",
+    "summary": "2 claims from 2 sources address 'risks'. The evidence is predominantly favourable (2 supportive, 0 critical, 0 mixed, 0 neutral). Evidence strength: moderate; 1 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "moderate",
+    "paragraph": null,
+    "supporting": [
+      "clm_10857b65f724cfbc",
+      "clm_100a121526e8479f"
+    ],
+    "opposing": [],
+    "quantitative": [],
+    "disputed": [],
+    "uncertainty": [
+      "fewer than three independent sources",
+      "no counter-evidence was found, which may reflect search limits rather than consensus"
+    ],
+    "n_claims": 2,
+    "n_sources": 2,
+    "in_contradiction": []
+  },
+  {
+    "id": "thm_f5d218259cd5dde8",
+    "angle": "Adoption Barriers",
+    "summary": "1 claims from 1 sources address 'Adoption Barriers'. The evidence is predominantly favourable (1 supportive, 0 critical, 0 mixed, 0 neutral). Evidence strength: weak; 0 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "weak",
+    "paragraph": null,
+    "supporting": [
+      "clm_dac8ce9f011dc060"
+    ],
+    "opposing": [],
+    "quantitative": [],
+    "disputed": [],
+    "uncertainty": [
+      "fewer than three independent sources",
+      "no counter-evidence was found, which may reflect search limits rather than consensus"
+    ],
+    "n_claims": 1,
+    "n_sources": 1,
+    "in_contradiction": []
+  },
+  {
+    "id": "thm_ad4cbb0670223ac8",
+    "angle": "Stakeholder Readiness",
+    "summary": "2 claims from 2 sources address 'Stakeholder Readiness'. The evidence is mixed (1 supportive, 0 critical, 1 mixed, 0 neutral). Evidence strength: weak; 0 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "weak",
+    "paragraph": null,
+    "supporting": [
+      "clm_4c10bafd5500f079"
+    ],
+    "opposing": [
+      "clm_bdab39934fd74e00"
+    ],
+    "quantitative": [],
+    "disputed": [],
+    "uncertainty": [
+      "fewer than three independent sources"
+    ],
+    "n_claims": 2,
+    "n_sources": 2,
+    "in_contradiction": []
+  },
+  {
+    "id": "thm_0b2b2ebda6690a4d",
+    "angle": "evidence",
+    "summary": "1 claims from 1 sources address 'evidence'. The evidence is mixed (0 supportive, 0 critical, 0 mixed, 1 neutral). Evidence strength: weak; 0 claims verified or strongly supported, 0 unverified. 0 disagreement(s) involve this angle.",
+    "strength": "weak",
+    "paragraph": null,
+    "supporting": [
+      "clm_681e2b0f748722d8"
+    ],
+    "opposing": [],
+    "quantitative": [],
+    "disputed": [],
+    "uncertainty": [
+      "fewer than three independent sources",
+      "no counter-evidence was found, which may reflect search limits rather than consensus"
+    ],
+    "n_claims": 1,
+    "n_sources": 1,
+    "in_contradiction": []
+  }
+]

@@ -1,0 +1,47 @@
+# Local model registry. Nothing here is downloaded automatically.
+#
+# `preferred` lists name *patterns* (prefix match, case-insensitive) in order of
+# preference. At runtime the gateway asks Ollama which models are actually
+# installed (GET /api/tags) and picks the first installed match, so new
+# releases of a family (qwen3, llama4, gemma4 ...) are picked up without code
+# changes. Set `default_model` to pin an exact tag instead.
+default_model: ""
+preferred:
+  - qwen3
+  - qwen2.5
+  - gemma4
+  - gemma3
+  - llama3
+  - mistral
+  - phi4
+  - deepseek-r1
+  - gemma
+
+# Families the gateway recognises, with licence notes shown by `research-swarm doctor`.
+families:
+  qwen:      {licence: "Apache-2.0 (most sizes) / Qwen licence", json_mode: true}
+  llama:     {licence: "Llama Community Licence", json_mode: true}
+  mistral:   {licence: "Apache-2.0", json_mode: true}
+  gemma:     {licence: "Gemma Terms of Use", json_mode: true}
+  phi:       {licence: "MIT", json_mode: true}
+  deepseek:  {licence: "MIT (distilled weights inherit base licence)", json_mode: true}
+
+# Context window assumed when Ollama does not report one.
+default_context_tokens: 8192
+# Characters of prompt allowed per call (rough 4 chars/token budget, leaves room for output).
+max_prompt_chars: 16000
+
+# Which agents may use a local model, and for what. Every one of these has a
+# deterministic fallback (see docs/AGENTS.md); the model only adds quality.
+agent_assignments:
+  research_strategy: {task: plan_angles, model: ""}
+  query_intelligence: {task: expand_queries, model: ""}
+  devils_advocate: {task: alternative_hypotheses, model: ""}
+  disagreement: {task: classify_contradiction, model: ""}
+  synthesis: {task: synthesise, model: ""}
+
+# Suggested pulls for `research-swarm models pull` (asks before downloading).
+suggested_pulls:
+  lightweight: qwen2.5:3b
+  balanced: qwen2.5:7b
+  high_capacity: qwen2.5:14b

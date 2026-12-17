@@ -1,0 +1,25 @@
+# Optional. `docker compose up -d` runs the dashboard.
+# `docker compose --profile searxng up -d` also runs a private SearXNG instance for general web
+# search (then set RS_SEARCH__SEARXNG_URL=http://searxng:8080 for the app container, or
+# http://127.0.0.1:8888 for a native install).
+# The dashboard has no authentication: the port is bound to 127.0.0.1 only.
+services:
+  research-swarm:
+    build: .
+    ports: ["127.0.0.1:8765:8765"]
+    volumes:
+      - ./data:/app/data
+      - ./runs:/app/runs
+    environment:
+      RS_SEARCH__SEARXNG_URL: ${RS_SEARCH__SEARXNG_URL:-}
+      RS_APP__CONTACT_EMAIL: ${RS_APP__CONTACT_EMAIL:-}
+    extra_hosts: ["host.docker.internal:host-gateway"]
+
+  searxng:
+    profiles: ["searxng"]
+    image: searxng/searxng:latest
+    ports: ["127.0.0.1:8888:8080"]
+    volumes:
+      - ./searxng:/etc/searxng
+    environment:
+      SEARXNG_BASE_URL: http://127.0.0.1:8888/

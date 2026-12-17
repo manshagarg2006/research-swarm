@@ -1,0 +1,20 @@
+{"a": "Usage-based pricing increased gross margins for AI software companies in 2024.", "b": "Usage-based pricing did not increase gross margins for AI software companies in 2024.", "contradiction": true}
+{"a": "The global market for generative AI software was estimated at $45 billion in 2024.", "b": "The global market for generative AI software was estimated at $25 billion in 2024.", "contradiction": true}
+{"a": "Subscription AI products reached profitability within three years for most firms.", "b": "Most subscription AI products failed to reach profitability within three years.", "contradiction": true}
+{"a": "AI adoption among Indian enterprises increased to 48% in 2024.", "b": "AI adoption among Indian enterprises fell to 22% in 2024.", "contradiction": true}
+{"a": "Outcome-based pricing improved customer retention for AI vendors.", "b": "Outcome-based pricing reduced customer retention for AI vendors.", "contradiction": true}
+{"a": "Inference costs per token declined sharply between 2022 and 2024.", "b": "Inference costs per token rose sharply between 2022 and 2024.", "contradiction": true}
+{"a": "Vertical AI applications grew revenue faster than horizontal chatbot products.", "b": "Vertical AI applications grew revenue more slowly than horizontal chatbot products.", "contradiction": true}
+{"a": "Open-source models reduce licensing costs for AI startups.", "b": "Open-source models increase total licensing costs for AI startups.", "contradiction": true}
+{"a": "AI copilots increased developer productivity by 26% in a randomized trial.", "b": "AI copilots had no significant effect on developer productivity in a randomized trial.", "contradiction": true}
+{"a": "Enterprise AI spending in India grew 35% in 2024.", "b": "Enterprise AI spending in India grew 12% in 2024.", "contradiction": true}
+{"a": "Usage-based pricing increased gross margins for AI software companies.", "b": "Gross margins of AI software companies rose after they adopted usage-based pricing.", "contradiction": false}
+{"a": "The global market for generative AI software was estimated at $45 billion in 2024.", "b": "The global market for generative AI software was estimated at $46 billion in 2024.", "contradiction": false}
+{"a": "AI adoption among Indian enterprises increased to 48% in 2024.", "b": "Rainfall in Kerala declined sharply during the 2024 monsoon season.", "contradiction": false}
+{"a": "Subscription AI products reached profitability within three years.", "b": "Subscription AI products became profitable in under three years for most firms.", "contradiction": false}
+{"a": "Compute costs rose faster than revenue in 2024.", "b": "Revenue growth lagged rising compute costs in 2024.", "contradiction": false}
+{"a": "Government procurement of AI services in India expanded in 2024.", "b": "Indian government AI procurement grew in 2024.", "contradiction": false}
+{"a": "Open-source models reduce licensing costs for AI startups.", "b": "AI startups using open-source models pay lower licensing costs.", "contradiction": false}
+{"a": "Fraud losses dropped by a third after deploying the model.", "b": "AI adoption among Indian enterprises increased to 48% in 2024.", "contradiction": false}
+{"a": "Inference costs per token declined by 80% between 2022 and 2024.", "b": "Inference costs per token declined by 78% between 2022 and 2024.", "contradiction": false}
+{"a": "Investors remain skeptical of chatbot wrapper startups.", "b": "Investors are doubtful that chatbot wrapper startups have durable advantages.", "contradiction": false}
