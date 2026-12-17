@@ -16,6 +16,7 @@ from pathlib import Path
 from typing import Any
 
 
+
 def atomic_write_json(path: Path, data: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, tmp = tempfile.mkstemp(prefix=".state.", suffix=".tmp", dir=str(path.parent))
@@ -24,12 +25,18 @@ def atomic_write_json(path: Path, data: Any) -> None:
             json.dump(data, fh, ensure_ascii=False, indent=2, default=str)
             fh.flush()
             os.fsync(fh.fileno())
+
         os.replace(tmp, path)
-        dir_fd = os.open(str(path.parent), os.O_RDONLY)
-        try:
-            os.fsync(dir_fd)
-        finally:
-            os.close(dir_fd)
+
+        # Directory fsync is supported on Unix-like systems,
+        # but not on Windows.
+        if os.name != "nt":
+            dir_fd = os.open(str(path.parent), os.O_RDONLY)
+            try:
+                os.fsync(dir_fd)
+            finally:
+                os.close(dir_fd)
+
     except BaseException:
         if os.path.exists(tmp):
             os.unlink(tmp)
